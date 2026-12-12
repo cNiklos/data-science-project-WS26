@@ -16,3 +16,6 @@ __pycache__/
 
 # db file
 *.db
+
+# csv files
+*.csv
